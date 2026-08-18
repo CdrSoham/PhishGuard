@@ -1,0 +1,28 @@
+From: "GitHub Billing Team" <support@github.com>
+To: alex.developer@company.org
+Subject: Your GitHub Enterprise Invoice Receipt - August 2026
+Date: Tue, 18 Aug 2026 09:15:22 +0000
+Authentication-Results: mx.google.com;
+    dkim=pass header.i=@github.com;
+    spf=pass (google.com: domain of support@github.com designates 192.30.252.192 as permitted sender);
+    dmarc=pass (p=REJECT sp=REJECT) header.from=github.com
+Received-SPF: pass (google.com: domain of support@github.com designates 192.30.252.192 as permitted sender)
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Alex,
+
+Thank you for using GitHub Enterprise.
+
+This is an automated receipt confirming that your monthly billing subscription payment of $21.00 has been successfully processed on August 18, 2026.
+
+Payment Method: Visa ending in 4242
+Invoice Reference: INV-GH-2026-89218
+
+You can review your detailed breakdown and past billing history in your account settings at any time:
+https://github.com/settings/billing
+
+No further action is required on your part. If you have questions regarding your plan, please visit our documentation at https://docs.github.com/billing.
+
+Best regards,
+The GitHub Billing Team
+https://github.com

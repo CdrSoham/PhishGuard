@@ -1,0 +1,26 @@
+From: "Microsoft 365 Security" <admin-notify@cloud-auth-notice.click>
+To: sarah.connor@enterprise.com
+Subject: Action Required: Microsoft 365 Password Expiration Notification
+Date: Tue, 18 Aug 2026 07:44:19 +0000
+Authentication-Results: mx.google.com;
+    spf=softfail;
+    dkim=none;
+    dmarc=fail
+Received-SPF: softfail
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Sarah,
+
+Your Microsoft 365 corporate account password will expire in 12 hours.
+
+To prevent disruption to your email, Teams, and cloud access, you must retain or change password immediately before the deadline.
+
+Click below to reset your password and keep your current login credentials:
+http://bit.ly/m365-pass-update
+
+Please confirm your identity by logging into the corporate portal within 24 hours.
+
+If you did not request this change, contact your IT administrator right away.
+
+Global IT Helpdesk Team
+Microsoft Online Services

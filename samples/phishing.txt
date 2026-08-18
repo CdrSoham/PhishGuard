@@ -1,0 +1,40 @@
+From: "PayPal Account Security" <alert-support@paypa1-security.xyz>
+To: john.doe@victim-corp.com
+Subject: URGENT: Your PayPal Account Has Been Suspended - Immediate Action Required!
+Date: Tue, 18 Aug 2026 04:12:00 +0000
+Authentication-Results: mx.google.com;
+    dkim=fail;
+    spf=fail (google.com: domain of alert-support@paypa1-security.xyz does not designate sender IP);
+    dmarc=fail
+Received-SPF: fail
+Content-Type: multipart/mixed; boundary="----=_Part_99182_77182"
+
+------=_Part_99182_77182
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Valued Customer,
+
+WARNING: We detected unauthorized access and suspicious sign-in attempts on your PayPal account from an unknown IP address in Moscow, Russia.
+
+Your account has been temporarily SUSPENDED to protect your funds.
+
+You MUST take immediate action within 24 hours to verify your identity and restore full access. Failure to do so will result in permanent account termination and legal action to recover unresolved balances.
+
+To restore your account:
+1. Click our secure portal: http://192.168.1.45/login-verify/account-update.php?user=john.doe
+2. Enter your password and current online banking credentials.
+3. Submit your 6-digit OTP verification code and Credit Card CVV number to confirm cardholder ownership.
+
+Attached: Account_Verification_Form.pdf.exe
+
+Do not ignore this message. Your immediate response is required.
+
+PayPal Security Operations Center
+http://192.168.1.45/paypal-auth/
+
+------=_Part_99182_77182
+Content-Disposition: attachment; filename="Account_Verification_Form.pdf.exe"
+Content-Type: application/octet-stream
+
+[Binary executable payload disguised as PDF document]
+------=_Part_99182_77182--
