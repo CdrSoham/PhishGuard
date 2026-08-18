@@ -3,7 +3,7 @@
 **Phishing Email Analyzer & SOC Incident Triage Platform**
 
 Live Demo: [Add Streamlit URL here]  
-GitHub: [Add GitHub URL here]
+GitHub: https://github.com/CdrSoham/PhishGuard
 
 ---
 
@@ -212,7 +212,7 @@ PhishGuard/
 ### Steps
 ```bash
 # 1. Clone repository
-git clone https://github.com/your-username/PhishGuard.git
+git clone https://github.com/CdrSoham/PhishGuard.git
 cd PhishGuard
 
 # 2. Create virtual environment
